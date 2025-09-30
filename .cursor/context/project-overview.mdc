@@ -1,0 +1,26 @@
+# PPFS Digital Client Onboarding System
+
+## Project Overview
+A comprehensive digital client onboarding system for Protection & Prosperity Financial Services (PPFS), built with modern technologies and designed for security, compliance, and user experience.
+
+## Technology Stack
+- **Backend**: NestJS + TypeScript + PostgreSQL + Redis
+- **Frontend**: React 18 + TypeScript + Material-UI
+- **Infrastructure**: Docker Compose for development and production
+- **Authentication**: Auth0 integration
+- **Third-party Services**: AWS S3, Google Document AI, Onfido, DocuSign
+
+## Key Features
+- **Client Onboarding**: Guided Fact-Find with auto-save
+- **Document Processing**: OCR integration with Google Document AI
+- **KYC/AML Compliance**: Onfido integration with liveness checks
+- **Financial Analysis**: Real-time calculations and needs analysis
+- **E-Signature Workflow**: DocuSign integration
+- **Reporting**: PDF generation with Puppeteer
+
+## Compliance Requirements
+- Follow GDPR compliance patterns
+- Implement proper audit logging
+- Use encryption for sensitive data
+- Follow financial services security standards
+- Implement proper data retention policies

@@ -1,0 +1,31 @@
+# Frontend Rules (React + TypeScript)
+
+## Component Structure
+- Use functional components with hooks
+- Implement proper error boundaries
+- Use Material-UI components and theming
+- Follow React best practices for component composition
+- Use React Hook Form with Yup validation
+- Implement proper loading states and error handling
+
+## File Organization
+src/
++-- components/ # Reusable UI components
++-- pages/ # Page components
++-- layouts/ # Layout components
++-- contexts/ # React contexts
++-- hooks/ # Custom hooks
++-- services/ # API services
++-- theme.ts # Material-UI theme
+
+## State Management
+- Use React hooks effectively (useState, useEffect, useContext, etc.)
+- Implement custom hooks for reusable logic
+- Use context API for global state when appropriate
+- Implement proper data fetching strategies
+
+## Performance Optimization
+- Implement code splitting and lazy loading
+- Use React.memo and useMemo where appropriate
+- Optimize for Core Web Vitals
+- Implement proper caching strategies

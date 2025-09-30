@@ -1,0 +1,32 @@
+# Backend Code Examples
+
+## Service Pattern
+```typescript
+@Injectable()
+export class ClientsService {
+  constructor(
+    private readonly clientsRepository: ClientsRepository,
+    private readonly auditService: AuditService,
+  ) {}
+
+  async createClient(createClientDto: CreateClientDto): Promise<Client> {
+    // Implementation with proper error handling
+  }
+}
+```
+
+## Controller Pattern
+```typescript
+@Controller('clients')
+@UseGuards(JwtAuthGuard)
+export class ClientsController {
+  constructor(private readonly clientsService: ClientsService) {}
+
+  @Post()
+  @UseGuards(RolesGuard)
+  @Roles('admin', 'advisor')
+  async create(@Body() createClientDto: CreateClientDto) {
+    return this.clientsService.createClient(createClientDto);
+  }
+}
+```

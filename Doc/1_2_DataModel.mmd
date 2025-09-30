@@ -1,0 +1,48 @@
+erDiagram
+    CLIENT ||--o{ CLIENT_PROFILE : has
+    CLIENT {
+        string client_id PK
+        string client_type "Individual | Joint"
+        datetime created_at
+        string status "Draft | InProgress | Completed"
+    }
+    CLIENT_PROFILE {
+        string profile_id PK
+        string client_id FK
+        string role "Primary | Secondary"
+        string title
+        string first_name
+        string surname
+        date dob
+        string pps_number
+        string address_line1
+        string eircode
+        string email
+        string mobile
+        bool smoker
+        string health_status
+    }
+    CLIENT ||--o{ EMPLOYMENT : has
+    CLIENT ||--o{ INCOME : has
+    CLIENT ||--o{ EXPENSE : has
+    CLIENT ||--o{ ASSET : has
+    CLIENT ||--o{ LIABILITY : has
+    CLIENT ||--o{ PROTECTION_POLICY : has
+    CLIENT ||--o{ GOAL : has
+    CLIENT ||--o{ DOCUMENT : uploads
+    CLIENT ||--|| NEEDS_ANALYSIS : generates
+    NEEDS_ANALYSIS {
+        string analysis_id PK
+        string client_id FK
+        decimal life_cover_gap
+        decimal retirement_shortfall
+        datetime generated_at
+    }
+    DOCUMENT {
+        string doc_id PK
+        string client_id FK
+        string doc_type "ID | ProofOfAddress | Policy | Pension"
+        string file_url
+        json ocr_extracted_data
+        string verification_status
+    }

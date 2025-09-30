@@ -1,0 +1,37 @@
+# Backend Rules (NestJS)
+
+## Architecture
+- Follow the repository pattern
+- Keep business logic in service layers
+- Use DTOs for data validation
+- Implement proper error handling with custom exceptions
+- Use decorators for authentication and authorization
+- Follow NestJS module structure (controllers, services, modules)
+
+## File Organization
+src/
++-- auth/ # Authentication and authorization
++-- clients/ # Client management
++-- documents/ # Document processing
++-- kyc/ # KYC/AML compliance
++-- analysis/ # Financial analysis
++-- reports/ # Report generation
++-- esignature/ # E-signature workflows
++-- crm/ # CRM integration
++-- webhooks/ # Third-party webhooks
++-- audit/ # Audit logging
++-- database/ # Database entities and migrations
+
+## API Design
+- Use RESTful API principles
+- Implement proper HTTP status codes
+- Use Swagger/OpenAPI documentation
+- Follow consistent response formats
+- Implement proper error responses
+
+## Integration Patterns
+- Use proper error handling for third-party services
+- Implement retry mechanisms
+- Use webhooks for async operations
+- Follow security best practices for API keys
+- Implement proper logging and monitoring

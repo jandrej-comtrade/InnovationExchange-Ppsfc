@@ -1,0 +1,17 @@
+flowchart TD
+    A[Client Portal / Mobile Web] -->|1. Submit Profile & Financial Data| B(Client Onboarding Service)
+    A -->|2. Upload ID/Proof of Address| C[OCR & IDV Service]
+    A -->|3. Upload Policy/Pension Docs| D[AI-OCR Engine]
+    B -->|4. Persist Structured Data| E[(Onboarding DB)]
+    D -->|5. Extracted Fields| B
+    C -->|6. Verified KYC Status| B
+    B -->|7. Trigger Needs Analysis| F[Needs Analysis Engine]
+    F -->|8. Compute Gaps & Recommendations| B
+    B -->|9. Generate Report| G[Report Generator]
+    G -->|10. PDF Output| A
+    B -->|11. Send for E-Sign| H[E-Signature Service]
+    H -->|12. Signed Docs| E
+    B -->|13. Sync Client Data| I[Broker CRM (BIS)]
+    I -->|14. Pre-fill Known Data| B
+    J[Advisor Dashboard] -->|15. View Alerts & Pipeline| B
+    K[Analytics Dashboard] -->|16. Pull Metrics| E

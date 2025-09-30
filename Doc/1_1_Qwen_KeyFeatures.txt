@@ -1,0 +1,42 @@
+As a Senior Business Analyst and Requirements Engineering specialist with extensive experience in enterprise software development, 
+stakeholder management, and technical documentation I need to prepare a comprehensive MVP/Prototype description for a digital transformation of client’s onboarding process. The goal is to design an automated system – leveraging AI, OCR, and other innovative tools to streamline how PPFS onboards new personal clients based on attached file.
+
+Provide me markdown and data flow files which will be used for implementation.
+
+Key features:
+- Fully Digital Client Intake: Clients should be able to complete the entire onboarding online via a secure portal or app.
+    - All required forms (Terms of Business, Consent, Financial Review, etc.) would be consolidated into a guided digital questionnaire.
+    - This digital fact-find can be done self-service by the client or collaboratively with an advisor.
+    - For clients who prefer paper, the system will allow PPFS staff to input the data from paper forms into the same digital workflow.
+    - Save & Resume Capability: The system must allow clients to start their financial review, save progress, and resume later.
+    - If a client stops halfway, their data is saved securely for when they or an admin return to complete it.
+    - Maximum of 45 minutes completion time
+- Single Data Entry, Multiple Uses: Information collected (client details, financial data, policy info) will populate all relevant sections automatically.
+    - Enter once, reuse everywhere: for example, a client’s name and date of birth input on the profile section should flow into the Terms of Business, factfind, Letters of Authority, etc., avoiding duplication.
+    - Modern onboarding solutions emphasize eliminating redundant data entry; instead, structured data is shared across forms and documents.
+- Electronic Signatures for Forms: Integrate an e-signature solution (e.g. DocuSign or similar) so that clients can sign the Terms of Business, consent forms, and any authorization letters digitally. This can reduce the need for printing and scanning.    
+- OCR Data Capture for Documents: When clients provide existing policy documents (e.g. life insurance schedules, pension statements), the system will use AI-driven OCR to extract key information from PDFs or images.
+    - Instead of an administrator manually keying in policy details, the system can scan uploaded documents and auto-fill fields like policy number, insurer, coverage amount, premiums, maturity date, etc.
+- Real-Time Needs Analysis Integration: The data collected will feed directly into PPFS’s needs analysis calculators. Ideally, the logic of the current Excel calculators will be built into the new system (or the Excel sheets will be connected via integration). As soon as client data is entered or updated, the system should compute the financial needs analysis results dynamically.
+- Personalized Client Report Output: At the end of the onboarding data collection, the system should generate a personalized, easyto-follow report for the client – essentially a “Financial Needs Analysis” summary. This report would recap the client’s financial situation (assets, policies, goals) and highlight identified needs or gaps (e.g. “You have a protection gap of €X in life cover” or “Expected retirement income shortfall of €Y per year”).
+    - It should be well-formatted for both digital viewing and printing.
+    - Clients can take this away in digital form (PDF) or request a hard copy. This serves as a basis for discussion and ensures the client has a tangible outcome from the onboarding process, even before any product recommendations are made.
+- Standardized Recommendations Workflow: Based on the needs analysis and using PPFS’s “house views”, the system can help advisors by suggesting preliminary recommendations (e.g., suggesting a certain life insurance cover or pension contribution to address the identified gaps).
+    - Advisors will use their expertise to refine these, but having a consistent starting point ensures standardized advice across the firm.
+    - The platform might allow the advisor to prepare a draft “Recommendations” plan in the system, which the client can later view, accept, tweak, or decline. This creates a clear audit trail of advice given, and client decisions – useful for compliance and for keeping the advice process client-centric.
+- Compliance & AML Checks Built-In: The onboarding system will incorporate KYC/AML steps seamlessly into the workflow.
+    - For all clients, it should capture mandatory KYC info (proof of identity, address, etc.). For higher-risk or complex clients, it should prompt additional AML requirements (e.g., source of funds declarations, politically exposed person checks).
+    - Can we integrate a digital identity verification tools so that clients can, for example, scan their ID and a utility bill using their phone camera, and the system verifies them in seconds.
+- User Roles and Data Security: The platform will have role-based access. Clients can only see their own data and input their information. PPFS advisors and support staff can see and edit client data, but sensitive info (like uploaded IDs or financial documents) should be protected. Strong encryption and security measures are a must since personal financial data will be stored. The system should also maintain a change log (who updated what and when) to support compliance audits and the Consumer Protection Code requirements for record-keeping. 
+- Support for Joint Accounts: Many clients are couples (married or partners) who want a combined financial plan. The onboarding should gracefully handle either individuals or joint clients. This means it can collect information for two people in one process (linking spouses/partners), and clearly distinguish whose details are whose. For example, the fact-find form can have sections for “Client A” and “Client B” where applicable or allow inviting a spouse to fill in either part. The resulting needs analysis would then consider the household as a whole. Making the household view clear and easily toggleable is important (especially if a couple’s finances are being considered together).
+- Scalability and Future Expansion: While phase one focuses on individual/retail clients, the platform should be scalable/designable to accommodate future phases (e.g. onboarding corporate clients or businesses). Corporate onboarding may involve collecting different data (company financials, director information, etc.). Ensuring the system is built on a flexible architecture (with customizable forms and workflows) will make it easier to extend to those use cases later without a complete overhaul.
+- Secure Cloud Infrastructure: We expect the solution to be delivered as a cloud-based web application (given PPFS hopes to havemultiple offices and clients across regions).
+    - Vendors might propose using established cloud platforms for hosting, which offer robust security and scalability.
+    - Data must be stored in compliance with GDPR and Irish regulations – on EU data centers. Security features like encryption at rest, in transit (HTTPS), role-based access, and regular backups will be mandatory.
+- Analytics and Tracking: The system could include a dashboard for PPFS management to track onboarding progress across prospects (e.g., how many have completed the process, where drop-offs occur, etc.). This can provide insights to continuously improve the client experience. It can also alert advisors when a client has completed their part and is waiting for advisor input, or vice versa – effectively creating a smoother workflow management for the onboarding pipeline.
+
+
+
+
+
+

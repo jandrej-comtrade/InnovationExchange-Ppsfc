@@ -1,0 +1,126 @@
+erDiagram
+    CLIENT ||--o{ CLIENT_PROFILE : has
+    CLIENT ||--o{ EMPLOYMENT : has
+    CLIENT ||--o{ INCOME : has
+    CLIENT ||--o{ EXPENSE : has
+    CLIENT ||--o{ ASSET : has
+    CLIENT ||--o{ LIABILITY : has
+    CLIENT ||--o{ PROTECTION_POLICY : has
+    CLIENT ||--o{ PENSION_SCHEME : has
+    CLIENT ||--o{ GOAL : has
+    CLIENT ||--o{ DEPENDENT : has
+    CLIENT ||--|| KYC_VERIFICATION : has
+    CLIENT ||--o{ DOCUMENT_UPLOAD : has
+    CLIENT ||--|| NEEDS_ANALYSIS : generates
+
+    CLIENT {
+        string client_id PK
+        string crm_id
+        string client_type "Individual | Joint"
+        bool is_joint
+        string joint_client_id
+        string status "Draft | InProgress | Completed"
+        datetime created_at
+        datetime updated_at
+    }
+    CLIENT_PROFILE {
+        string profile_id PK
+        string client_id FK
+        string role "Primary | Secondary"
+        string title
+        string first_name
+        string surname
+        date dob
+        string pps_number
+        string address
+        string eircode
+        string email
+        string mobile
+        string tax_residency
+        bool smoker
+        string health_status
+    }
+    KYC_VERIFICATION {
+        string client_id FK
+        string id_document_url
+        string proof_of_address_url
+        string idv_provider_response
+        string aml_risk_level
+        bool verified
+        datetime verified_at
+    }
+    NEEDS_ANALYSIS {
+        string analysis_id PK
+        string client_id FK
+        decimal life_cover_gap
+        decimal retirement_shortfall
+        decimal education_funding_gap
+        datetime generated_at
+    }
+    DOCUMENT_UPLOAD {
+        string doc_id PK
+        string client_id FK
+        string file_url
+        string doc_type "ID | ProofOfAddress | Policy | Pension | Other"
+        json ocr_extracted_data
+        bool ocr_verified
+    }
+    GOAL {
+        string goal_id PK
+        string client_id FK
+        string description
+        string timeframe
+        string priority
+        bool is_joint_goal
+    }
+    EMPLOYMENT {
+        string employment_id PK
+        string client_id FK
+        string employer_name
+        string employment_type
+        decimal gross_income
+        string income_frequency
+        bool has_pension
+        bool has_death_in_service
+    }
+    INCOME {
+        string income_id PK
+        string client_id FK
+        string income_type
+        decimal annual_amount
+        bool ceases_on_death_illness
+    }
+    ASSET {
+        string asset_id PK
+        string client_id FK
+        string asset_type
+        string owner
+        string institution
+        decimal current_value
+        bool sell_on_death_illness
+    }
+    LIABILITY {
+        string liability_id PK
+        string client_id FK
+        string debt_type
+        decimal balance
+        int remaining_term_years
+        bool has_protection
+    }
+    PROTECTION_POLICY {
+        string policy_id PK
+        string client_id FK
+        string provider
+        string policy_type
+        decimal life_cover
+        decimal illness_cover
+        string purpose
+    }
+    PENSION_SCHEME {
+        string pension_id PK
+        string client_id FK
+        string provider
+        string pension_type
+        decimal current_value
+        int retirement_age
+    }

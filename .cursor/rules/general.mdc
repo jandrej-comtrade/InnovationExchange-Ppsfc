@@ -1,0 +1,33 @@
+# General Project Rules
+
+## Project Context
+This is a comprehensive digital client onboarding system for Protection & Prosperity Financial Services (PPFS), built with modern technologies and designed for security, compliance, and user experience.
+
+## Code Style and Standards
+
+### TypeScript
+- Use TypeScript for all new files
+- Prefer functional components in React
+- Use snake_case for database columns
+- Follow strict TypeScript configuration
+- Use proper type definitions and interfaces
+
+### Docker
+- Always run docker with "--no-cache" option
+- Use multi-stage builds for production
+- Follow docker-compose best practices
+
+### Security
+- Implement Auth0 authentication
+- Use role-based access control (RBAC)
+- Encrypt sensitive data
+- Follow security headers and CORS policies
+- Implement proper input validation
+- Use rate limiting and throttling
+
+### Performance
+- Implement proper caching strategies
+- Use Redis for session management
+- Optimize database queries
+- Implement code splitting and lazy loading
+- Follow Core Web Vitals best practices

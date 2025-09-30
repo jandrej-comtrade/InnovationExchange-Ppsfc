@@ -1,0 +1,19 @@
+# Database Rules
+
+## Schema Design
+- Use snake_case for column names
+- Follow TypeORM entity patterns
+- Implement proper relationships and constraints
+- Use migrations for schema changes
+- Follow audit logging patterns
+
+## Database Schema
+- **Clients**: Core client information and session management
+- **Client Profiles**: Personal details, contact information
+- **KYC Verifications**: Identity verification and AML compliance
+- **Document Uploads**: File management and OCR processing
+- **Needs Analysis**: Financial analysis and recommendations
+- **Financial Data**: Goals, employment, income, assets, liabilities
+- **Protection Policies**: Existing insurance policies
+- **Pension Schemes**: Retirement planning data
+- **Audit Logs**: Comprehensive audit trail for compliance
